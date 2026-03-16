@@ -1,16 +1,12 @@
-### Computer Science Student | Aspiring Full Stack Developer | AI Enthusiast
+### Computer Science Student | Aspiring Full Stack Developer and AI Enthusiast
 
 * 🔭 I’m currently working on **AI Code Analyzer – a tool that analyzes time & space complexity and optimizes code**
 
-* 🌱 I’m currently learning **Machine Learning, Cloud Computing, Data Structures and Algorithms**
+* 🌱 I’m currently learning **Machine Learning, Full Stack Development, Cloud Computing and Algorithms**
 
 * 👨‍💻 All of my projects are available on **[my GitHub](https://github.com/diyarane)**
 
 * 💬 Ask me about **Python, C++, JavaScript, Data Structures, and SQL**
-
-* 📫 How to reach me **[diyarane@gmail.com](mailto:diyarane@gmail.com)**
-
-* ⚡ Fun fact **I like thinking about life as if I'm the main character in a cinematic story**
 
 ---
 
