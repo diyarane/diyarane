@@ -39,7 +39,7 @@
 ### Featured Projects
 
 **AI Code Analyzer**
-https://github.com/diyarane/codeanalyzer
+https://github.com/diyarane/python-code-analyzer 
 
 **Stock Price Prediction System**
-https://github.com/diyarane/stock-prediction
+https://github.com/diyarane/stock-market-predictor 
